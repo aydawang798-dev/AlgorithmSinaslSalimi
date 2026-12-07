@@ -1,0 +1,2 @@
+# AlgorithmSinaslSalimi
+Tamrinat dars
